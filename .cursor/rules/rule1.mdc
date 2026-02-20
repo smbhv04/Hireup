@@ -1,0 +1,13 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+
+# Your rule content
+
+- You can @ files here
+- You can use markdown but dont have to
+
+everytime you see the web app is not runninng run it and make sure it runs on localhost:3000 only without any errors in terminal or webapp , kill other process if its running on this port
+

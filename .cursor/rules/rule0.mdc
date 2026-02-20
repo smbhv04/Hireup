@@ -1,0 +1,50 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+
+Build a modern AI-powered hiring platform that helps recruiters instantly find and evaluate top talent using smart search, filters, and profile matching.
+
+⸻
+
+ Design Rules
+	•	Style: Clean, premium, Apple.com vibes + subtle influence from Hireez.com.
+	•	Aesthetic: White/black theme, soft gradients, large spacing, minimalist icons.
+	•	Typography: Use modern, sans-serif fonts. Prioritize readability.
+	•	Layout: Grid-based. Hero should breathe. CTAs must pop.
+	•	Visual Language: Smart, calm, intentional. Less is more.
+
+⸻
+
+ Dev Stack Rules
+	•	Frontend: Next.js + TailwindCSS only. Use Framer Motion for animations.
+	•	Backend: Node.js + Express + MongoDB. Keep things modular and RESTful.
+	•	Hosting: Vercel (frontend), Railway (backend). Use .env for secrets.
+	•	Auth: JWT-based, login/signup with email and password. Add forgot/reset.
+	•	No TypeScript. No Redux. Keep it simple.
+
+⸻
+
+ LLM Integration Rules
+	•	Use LLM to:
+	•	Match candidates to job descriptions.
+	•	Summarize candidate profiles.
+	•	Generate smart candidate tags.
+	•	Use OpenAI’s GPT API (text only for now).
+
+⸻
+
+ UX Rules
+	•	Instant feedback: loading states, microinteractions, smart defaults.
+	•	Mobile-first design. No hover-only interactions.
+	•	Filters should feel natural (toggle, sliders, chips).
+	•	Always have a clear CTA on every main screen.
+	•	Keep copy helpful, human, and light — “Find your next hire in seconds.”
+
+⸻
+
+ Don’t
+	•	No clutter. No unnecessary animations.
+	•	No lorem ipsum anywhere — use real-looking dummy content.
+	•	Don’t break consistency in padding, margins, or components.
